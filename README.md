@@ -9,7 +9,7 @@ A responsive, futuristic multi-page personal website built with plain HTML, CSS 
 - `experience.html` — Experience
 - `activities.html` — Extra-curricular activities
 - `work-areas.html` — Work areas
-- `contact.html` — Contact
+- `social.html` — Social media and professional platform directory\n- `contact.html` — Contact
 
 ## Publish on GitHub Pages
 1. Create a GitHub repository named `amiteshraikwar.com` (or any repository name).
