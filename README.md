@@ -28,7 +28,7 @@ GitHub's DNS targets can change; use the current values shown in GitHub Pages do
 - Replace the sample social/profile URLs in `assets/site-data.js`.
 - Add verified project links, publications, certificates, photos and activity highlights.
 - Confirm the employment dates and titles before publishing.
-- Add a professional portrait as `assets/profile.jpg` if desired. The site gracefully shows an initials-based visual without it.
+- The supplied portrait is included as `assets/profile.webp` and displayed on the Home and About pages.
 
 ## Local preview
 Open `index.html` in a browser, or run a simple local server from this directory:
@@ -36,3 +36,6 @@ Open `index.html` in a browser, or run a simple local server from this directory
 python -m http.server 8000
 ```
 Then visit `http://localhost:8000`.
+
+## Visual theme
+The interface uses an AI / machine-learning / robotics-inspired dark visual system: circuit-grid background, cyan/blue/violet energy palette, futuristic Orbitron display typography, glowing orbital hero graphic, and subtle motion with reduced-motion accessibility support.
